@@ -1,0 +1,12 @@
+import streamlit as st
+st. title("Come quando i bambini...")
+st. subheader ("Martina Gaggioli")
+st write("La felicità è vedere il sorriso dei bambini,")
+st.write("quando giocano nei cortili.")
+st.write("La felicità è vedere gli occhi pieni d'amore,")
+st.write("come quando d'estate sorge il sole.")
+st.write("La felicità è vivere con spensieratezza,")
+st.write("questa è la vera bellezza.")
+st.write("La felicità è ridere con gli amici,") 
+st.write("come da piccoli andare in bici.")
+st. feedback("stars")
